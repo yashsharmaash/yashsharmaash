@@ -56,6 +56,3 @@
   
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR-GITHUB-USERNAME&style=flat-square&color=blue" alt="profile views" />
-</p>
